@@ -1,0 +1,7 @@
+description: Read-only Q&A over the published invoice Fabric Data Agent.
+tools:
+  - type: fabric_iq_preview
+    server_label: invoice-fabric
+    project_connection_id: "<foundry-project-connection-resource-id>"
+    server_url: "<published-fabric-data-agent-mcp-endpoint>"
+    require_approval: never

@@ -1,0 +1,16 @@
+.azure/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+*.pem
+*.pfx
+*.key
+*.tfstate*
+local.settings.json
+*.local.json
+*.local.yaml

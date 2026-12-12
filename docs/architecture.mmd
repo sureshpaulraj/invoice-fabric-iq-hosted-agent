@@ -1,0 +1,20 @@
+flowchart LR
+    U["Signed-in user<br/>Foundry Playground"]
+    subgraph FD["Microsoft Foundry project"]
+        A["Hosted agent<br/>Python / Microsoft Agent Framework"]
+        T["Toolbox<br/>Fabric IQ tool"]
+        M["GPT-4.1 model deployment"]
+    end
+    subgraph FA["Microsoft Fabric workspace"]
+        D["Published Fabric Data Agent"]
+        O["Fabric IQ ontology<br/>Invoice, invoice line, invoice exception,<br/>supplier, purchase order, purchase order line"]
+        S["Power BI semantic model<br/>Synthetic data and DAX measures"]
+    end
+    AI["Azure Monitor<br/>Application Insights"]
+    U <-->|"Responses API"| A
+    A -->|"MCP / agent identity"| T
+    T -->|"MCP / delegated Entra user identity"| D
+    D -->|"Ground answers in business entities"| O
+    O -->|"Data and measure bindings"| S
+    A -->|"Model inference"| M
+    A -.->|"OpenTelemetry"| AI
