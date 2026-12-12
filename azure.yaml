@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
 name: invoice-fabric-iq
 infra:
-    provider: microsoft.foundry
+    provider: bicep
+    path: infra
 requiredVersions:
     azd: '>=1.32.0'
 services:
